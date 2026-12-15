@@ -29,7 +29,7 @@ This repo is a continuation of the project with the same rules, but also a perso
 
 
 # Approach 
-Current version uses handcrafted rules, including piece-square tables (PST), move-ordering scoring, and game-phase scoring to evaluate positions. 
+Current version uses handcrafted rules, including **piece-square tables (PST)**, **move-ordering scoring**, and **game-phase scoring** to adjust PSTs when evaluating positions. 
 Key implementations include a **minimax algorithm** and **alpha-beta pruing** to save time on searches. 
 
 
